@@ -1,0 +1,7 @@
+before_lambda
+.terraform
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.zip
+terraform.tfvars
