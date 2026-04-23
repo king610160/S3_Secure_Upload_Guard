@@ -4,6 +4,15 @@
 
 ---
 
+## 🏗️ 架構圖 (Architectural)
+
+- 黑字為一般的請求流向
+- 紅字為發生錯誤時會額外走的流程
+
+    ![系統架構圖](./image/s3_secure_upload.png)
+
+---
+
 ## 📌 核心架構與流程
 
 本專案採用非同步事件驅動設計（Event-Driven Architecture），確保系統的高可用性與解耦：
